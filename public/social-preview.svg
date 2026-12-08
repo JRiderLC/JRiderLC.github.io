@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090b12"/><stop offset="1" stop-color="#222647"/></linearGradient><linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9fb9ff"/><stop offset=".55" stop-color="#b49cff"/><stop offset="1" stop-color="#75dede"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1000" cy="140" r="260" fill="#657ad7" opacity=".12"/>
+  <circle cx="110" cy="590" r="260" fill="#7c55bb" opacity=".1"/>
+  <rect x="90" y="90" width="70" height="70" rx="18" fill="#18233d" stroke="#8da5ed" stroke-opacity=".6"/>
+  <text x="105" y="137" fill="#f4f5fb" font-family="Arial,sans-serif" font-size="30" font-weight="700">JR<tspan fill="#79e2e2">.</tspan></text>
+  <text x="90" y="260" fill="#aab7d3" font-family="Arial,sans-serif" font-size="20" letter-spacing="6">FULL-STACK WEB DEVELOPER</text>
+  <text x="90" y="365" fill="#f4f5fb" font-family="Arial,sans-serif" font-size="66" font-weight="700">Jorge Rider</text>
+  <text x="90" y="445" fill="url(#accent)" font-family="Arial,sans-serif" font-size="60" font-weight="700">Digital solutions, built with purpose.</text>
+  <text x="94" y="520" fill="#a4adbf" font-family="Arial,sans-serif" font-size="22">React · Node.js · JavaScript · PostgreSQL</text>
+</svg>
